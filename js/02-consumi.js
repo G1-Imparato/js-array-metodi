@@ -7,9 +7,9 @@ const sogliaAllarme = 15;
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio: stampare il giorno con il rispettivo kwh
+  Metodo: userò forEach
+  Restituisce: una stringa
 
   STEPS
   1 -
@@ -22,3 +22,11 @@ const sogliaAllarme = 15;
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+consumiKwh.forEach((consumo, indice) => {
+  if (consumo > sogliaAllarme) {
+    console.warn(`Soglia superata!`)
+  }
+  else {
+    console.log(`Giorno ${indice + 1} ${consumo} kwh`)
+  }
+})
