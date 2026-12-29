@@ -21,3 +21,7 @@ const prezziOriginali = [10, 25, 4.5, 80, 12];
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+const prezziScontati = prezziOriginali.map((Prezzo) => Prezzo - (Prezzo * 0.20));
+
+console.log(prezziScontati)
+console.log(prezziOriginali)
