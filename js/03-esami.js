@@ -6,9 +6,9 @@ const votiEsami = [24, 28, 17, 30, 15];
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio: trovare il prino voto inferiore a 18
+  Metodo: userò find
+  Restituisce: number (primo voto sotto 18)
 
   STEPS
   1 -
@@ -21,3 +21,5 @@ const votiEsami = [24, 28, 17, 30, 15];
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+const PrimoEsameNoSuperato = votiEsami.find((voto) => voto < 18)
+console.log(PrimoEsameNoSuperato)
