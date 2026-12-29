@@ -28,3 +28,4 @@ const Recensioni5StelleInSu = stelleRecensioni.filter((recensione) => recensione
 console.log(Recensioni4Stelle.length)
 console.log(Recensioni4StelleInSu.length)
 console.log(Recensioni5StelleInSu.length)
+

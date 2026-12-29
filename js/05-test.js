@@ -6,9 +6,9 @@ const esitiTest = [true, true, false, true];
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio: creare un array tuttisuperati per vedere se esiti test da tutti true
+  Metodo: userò every
+  Restituisce: true o false
 
   STEPS
   1 -
@@ -21,3 +21,8 @@ const esitiTest = [true, true, false, true];
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+const TuttiSuperati = esitiTest.every((test) => test === true)
+console.log(TuttiSuperati)
+
+const EsitoFinale = esitiTest.some((esito) => esito === false)
+console.log(EsitoFinale)
